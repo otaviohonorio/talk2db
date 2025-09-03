@@ -1,0 +1,10 @@
+langchain_community==0.2.10
+langchain_core==0.2.26
+langchain_openai==0.1.20
+mysql_connector_repackaged==0.3.1
+python-dotenv==1.0.1
+redis==5.0.7
+SQLAlchemy==2.0.30
+streamlit==1.36.0
+streamlit_option_menu==0.3.13
+streamlit_tags==1.2.8
