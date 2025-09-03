@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 import os
 
 redis_init()
-os.environ["OPENAI_API_KEY"] = 'sk-fqPBVl2XkIo9B3cNBnbPT3BlbkFJVYaUlahhyrwe'
+os.environ["OPENAI_API_KEY"] = 'UASHUHSAUHSAUHSA'
 load_dotenv()
 
 st.set_page_config(page_title="OpMon Chat", page_icon=":speech_balloon:")
